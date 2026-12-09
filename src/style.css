@@ -157,6 +157,8 @@ section { scroll-margin-top: calc(var(--masthead-h) + 12px); }
 .scholar-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; padding: 9px 16px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--ink); text-decoration: none; transition: border-color .15s, color .15s; }
 .scholar-link svg { color: var(--signal); }
 .scholar-link:hover { border-color: var(--signal); color: var(--signal); }
+.row.award { padding: 18px 0; }
+.row.award .where { margin: 0; }
 .thesis { font-family: var(--serif); font-style: italic; font-size: 16px; }
 
 /* figures inside research rows */
